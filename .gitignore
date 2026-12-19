@@ -1,0 +1,7 @@
+SKILL.md
+scripts/
+demo/
+churn_audit_output/
+__pycache__/
+*.pyc
+.venv/
