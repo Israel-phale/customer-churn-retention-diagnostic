@@ -1,6 +1,7 @@
 # Customer Churn & Retention Risk Predictor
 
 <a href="https://www.agensi.io/skills/customer-churn-retention-risk-predictor" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:9999px;background:#1f6feb;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:14px;text-decoration:none;line-height:1;border:1px solid #1a5fcc"><span style="font-weight:600">Customer Churn &amp; Retention Risk Predictor</span><span style="opacity:.85">on Agensi</span></a>
+
 A deterministic, privacy-first customer churn diagnostic and retention ROI ranker packaged as a universal `SKILL.md` AI agent skill (compatible with Claude Code, Cursor, Codex CLI, and Gemini CLI).
 
 **Live Marketplace Skill:** [Customer Churn & Retention Risk Predictor on Agensi](https://www.agensi.io/skills/customer-churn-retention-risk-predictor)
